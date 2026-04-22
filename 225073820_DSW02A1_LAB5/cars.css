@@ -1,0 +1,21 @@
+.hidden {
+  display: none;
+}
+
+#car-info {
+  margin: 20px 0;
+}
+
+#guess-ui {
+  margin: 20px 0;
+}
+
+button.disabled {
+  opacity: 0.5;
+  pointer-events: none;
+}
+
+#car-img {
+  width: 300px;
+  height: auto; /* keeps proportions */
+}
